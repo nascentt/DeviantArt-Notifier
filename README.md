@@ -30,6 +30,10 @@ The application source code is provided under the [PolyForm Noncommercial Licens
 
 DeviantArt names and logo/wordmark assets in `Assets/` are third-party branding and are not licensed for reuse by this project license. Their inclusion does not grant rights to use DeviantArt marks; seek permission from the respective rights holder for other uses.
 
+## Install Windows release
+
+Download and extract the `win-x64` release archive to a folder you can keep in place, then run `DeviantArtNotifier.exe`. This package is self-contained for 64-bit Windows and does not require a separate .NET installation. Keep the included `Assets` folder beside the executable. On first launch, connect to DeviantArt and approve the requested `message` permission. Windows may show a warning because preview builds are not code-signed. If launch-at-sign-in is enabled, the Startup shortcut points to this folder; if you move it later, turn that option off and back on in Settings to update the shortcut.
+
 ## Build the app
 
 Prerequisite: .NET 10 SDK on Windows.
