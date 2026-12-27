@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AssemblyName>DeviantArtNotifier</AssemblyName>
+    <RootNamespace>DeviantArtNotifier</RootNamespace>
+    <ApplicationIcon>Assets/DeviantArtMark.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <None Update="Assets/DeviantArtMark.ico" CopyToOutputDirectory="PreserveNewest" />
+    <None Update="Assets/DeviantArtMark.png" CopyToOutputDirectory="PreserveNewest" />
+    <None Update="Assets/DeviantArtOfficialWordmark.png" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

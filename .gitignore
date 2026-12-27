@@ -1,0 +1,11 @@
+bin/
+obj/
+.work/
+.vs/
+.idea/
+TestResults/
+publish/
+*.user
+*.suo
+*.log
+/DEVELOPER_NOTES.md
